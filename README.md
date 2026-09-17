@@ -66,5 +66,5 @@ The success of deep learning techniques in building protein models expands the p
 <img src="https://drive.usercontent.google.com/download?id=17kToUZlwbJ4PgorpUY7EGQA1lFnR_2Gh&export=view&authuser=0" height=24 alt="Link to Curriculum Vitae (Flipbook)"></a> 
 
 <br> </br>
-                       		
-    		
+
+                          
