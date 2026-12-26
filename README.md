@@ -74,6 +74,36 @@ The success of deep learning techniques in building protein models expands the p
 <a href = "https://colab.research.google.com/drive/1-F4C3LDwNdJ4igVqkPMteVbpTGhAlcCi?usp=sharing" title = "EDOME_AIBMDD_12.ipynb">EDOME_AIBMDD_12.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1DiTVSTpXrVyCz_FO-ZjJf5cTfc3JLnoH?usp=sharing" title = "R4PLSF_AIBMDD_12.ipynb">R4PLSF_AIBMDD_12.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1n04B3QknRPhNye-sAxvVFQgMTqRpsKRL?usp=sharing" title = "EDOME2_AIBMDD_12.ipynb">EDOME2_AIBMDD_12.ipynb</a></pre>
+<h3>Chapter 13: Extra Trees Applied to Vina Scoring Function</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1LyuVvOIBtoRfcS3rAcnH4mH2TJ9Ip5RF?usp=sharing" title = "BEx4AIM_AIBMDD_13.ipynb">BEx4AIM_AIBMDD_13.ipynb</a>
+<a href = "https://colab.research.google.com/drive/12MdGfjJuPF33tYrS-9WL01NPxBVfdn53?usp=sharing" title = "EDOME_AIBMDD_13.ipynb">EDOME_AIBMDD_13.ipynb</a>
+<a href = "https://colab.research.google.com/drive/15t6RYjORyrjc_WJ-9x32Z7kAUniOVeU7?usp=sharing" title = "R4PLSF_AIBMDD_13.ipynb">R4PLSF_AIBMDD_13.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1_vQcyteqgA2qeBum2nT5h1X6IN9vGAuw?usp=sharing" title = "EDOME2_AIBMDD_13.ipynb">EDOME2_AIBMDD_13.ipynb</a></pre>
+<h3>Chapter 14: Calibrating Scoring Functions with Bagging Regressor</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1UOBoK3pS51264M0rJowalvG8Kox-6xqG?usp=sharing" title = "BEx4AIM_AIBMDD_14.ipynb">BEx4AIM_AIBMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1w0i503JPNj41thxzyB0iFUD5suLDzvgE?usp=sharing" title = "EDOME_AIBMDD_14.ipynb">EDOME_AIBMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1kVUjUgcBFDp8IfUXZBLTbSu_1LseWQw7?usp=sharing" title = "R4PLSF_AIBMDD_14.ipynb">R4PLSF_AIBMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1t5jOkLjWfo2XMN1zjPBGpE_V7Ezs2FkF?usp=sharing" title = "EDOME2_AIBMDD_14.ipynb">EDOME2_AIBMDD_14.ipynb</a></pre>
+<h3>Chapter 15: Adjusting Scoring Functions with Voting Regressor</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/10xOf9qIjhGCAf33xGDCxkz0tHb0N3tBT?usp=sharing" title = "BEx4AIM_AIBMDD_15.ipynb">BEx4AIM_AIBMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1CmyFtUaOW-xEC3YhGvdYcWOpOFYxUUCp?usp=sharing" title = "EDOME_AIBMDD_15.ipynb">EDOME_AIBMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1fpHfrL_t18392iYL8X0mHFfDBRcBHovb?usp=sharing" title = "R4PLSF_AIBMDD_15.ipynb">R4PLSF_AIBMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1k7cE6rWOx3XbzV3aPF8DvXVwRbAjr9IK?usp=sharing" title = "EDOME2_AIBMDD_15.ipynb">EDOME2_AIBMDD_15.ipynb</a></pre>
+<h3>Chapter 16: Building a Scoring Function with Stacking Regressor</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/11wbu4f8ZyFhmx5EuK7sofVP_sXO6GgJS?usp=sharing" title = "BEx4AIM_AIBMDD_16.ipynb">BEx4AIM_AIBMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1CTwWLsrRVXu15KYiK3xi8ZT5jShkSgVa?usp=sharing" title = "EDOME_AIBMDD_16.ipynb">EDOME_AIBMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Q4IZOEclw-Ukvtkk4mIxyR7jBq8_WiEe?usp=sharing" title = "R4PLSF_AIBMDD_16.ipynb">R4PLSF_AIBMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/11FTKEM3R8tUCQKtmwLieLR4SpbPhSNDz?usp=sharing" title = "EDOME2_AIBMDD_16.ipynb">EDOME2_AIBMDD_16.ipynb</a></pre>
+<h3>Chapter 17: Ensemble Methods Applied to Docking Simulations</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1cCSJhcL_TtJJ9h-cfpl19zKliJNfQlvB?usp=sharing" title = "BEx4AIM_AIBMDD_17.ipynb">BEx4AIM_AIBMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/18H5e6be6AQFKJPjZyCumRDZGuAT4Qec3?usp=sharing" title = "EDOME_AIBMDD_17.ipynb">EDOME_AIBMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1VCYUvXtXLjvZrgsjOIORtNl4DHXVw-Ch?usp=sharing" title = "R4PLSF_AIBMDD_17.ipynb">R4PLSF_AIBMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1T9goEyndK1w0yoPMDxKU4XJDFIPtV33a?usp=sharing" title = "EDOME2_AIBMDD_17.ipynb">EDOME2_AIBMDD_17.ipynb</a></pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
