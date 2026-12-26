@@ -16,45 +16,52 @@ The success of deep learning techniques in building protein models expands the p
 <pre><a href = "https://colab.research.google.com/drive/1m2uF3sTL-w1o8zDj_sJZOjU0wDaGOY_t?usp=sharing" title = "BindingDB4AIM_VD1.ipynb">BindingDB4AIM_VD1.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1vSthK4rUKhiRqIlBor4ZrYv-pScB-gnf?usp=sharing" title = "VisData4AIM_VD1.ipynb">VisData4AIM_VD1.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1YZ__SlaArKpXXaKQdlIWgcPxlB8If-E0?usp=sharing" title = "PyTorchNN4PLSF_VD1.ipynb">PyTorchNN4PLSF_VD1.ipynb</a></pre>
-<h3>Chapter 03: Vina Scoring Function for Protein-Ligand Docking Simulations</h3>
+<h3>Chapter 03: AI-Based Models using Vina Scoring Function</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1m2uF3sTL-w1o8zDj_sJZOjU0wDaGOY_t?usp=sharing" title = "prepare_BindingDB4AI_VD1.ipynb">prepare_BindingDB4AI_VD1.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1vSthK4rUKhiRqIlBor4ZrYv-pScB-gnf?usp=sharing" title = "visualize_dataset4AI_VD1.ipynb">visualize_dataset4AI_VD1.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1YZ__SlaArKpXXaKQdlIWgcPxlB8If-E0?usp=sharing" title = "PyTorchNN4PLSF_VD1.ipynb">PyTorchNN4PLSF_VD1.ipynb</a></pre>
-<h3>Chapter 04: AI-Based Models using Vina Scoring Function</h3>
-<b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1Gs9W9TWMl5LWpETdnYIb1gbuNIpLlNRM?usp=sharing" title = "prepare_BindingDB4AI_VD2.ipynb">prepare_BindingDB4AI_VD2.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1wSVBB71fpZYTr5sZB2k3ivLLVC9ZSABf?usp=sharing" title = "visualize_dataset4AI_VD2.ipynb">visualize_dataset4AI_VD2.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/1Gs9W9TWMl5LWpETdnYIb1gbuNIpLlNRM?usp=sharing" title = "BindingDB4AIM_VD2.ipynb">BindingDB4AIM_VD2.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1wSVBB71fpZYTr5sZB2k3ivLLVC9ZSABf?usp=sharing" title = "VisData4AIM_VD2.ipynb">VisData4AIM_VD2.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1nmFod23IMpVl94jkZPzOW8MSaGonIUfX?usp=sharing" title = "PyTorchNN4PLSF_VD2.ipynb">PyTorchNN4PLSF_VD2.ipynb</a></pre>
-<h3>Chapter 05: Metrics to Evaluate Predictive Performance of AI-Based Models</h3>
+<h3>Chapter 04: Metrics to Evaluate AI-Based Models</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1GlwYEGPXMFCvSY_uHlxy_Aei7LTSetuO?usp=sharing" title = "prepare_BindingDB4AI_VD3.ipynb">prepare_BindingDB4AI_VD3.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1GtTUs-urLpCFDGHtLKSNKWOKY4Q93NUh?usp=sharing" title = "visualize_dataset4AI_VD3.ipynb">visualize_dataset4AI_VD3.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/1GlwYEGPXMFCvSY_uHlxy_Aei7LTSetuO?usp=sharing" title = "BindingDB4AIM_VD3.ipynb">BindingDB4AIM_VD3.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1GtTUs-urLpCFDGHtLKSNKWOKY4Q93NUh?usp=sharing" title = "VisData4AIM_VD3.ipynb">VisData4AIM_VD3.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1X2y-h1FPLunsIZfLK2O5OSkx2ROMFkBN?usp=sharing" title = "PyTorchNN4PLSF_VD3.ipynb">PyTorchNN4PLSF_VD3.ipynb</a></pre>
-<h3>Chapter 06: Feature Engineering for Scoring Function Development</h3>
+<h3>Chapter 05: Feature Engineering for Scoring Function Development</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/12hqcmPHpq-31z5Wi23KVn-hku2ji8dkS?usp=sharing" title = "prepare_BindingDB4AI_VD4.ipynb">prepare_BindingDB4AI_VD4.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/12hqcmPHpq-31z5Wi23KVn-hku2ji8dkS?usp=sharing" title = "BindingDB4AIM_VD4.ipynb">BindingDB4AIM_VD4.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1o5bWXRMttGq5AEgXAGlV2TQ5dYyaNT-b?usp=sharing" title = "FeatureEng4PLSF_VD4.ipynb">FeatureEng4PLSF_VD4.ipynb</a>
-<a href = "https://colab.research.google.com/drive/16-IJ7qdB9BQFfl0uH-bbs0stQSS8_kss?usp=sharing" title = "visualize_dataset4AI_VD4.ipynb">visualize_dataset4AI_VD4.ipynb</a>
+<a href = "https://colab.research.google.com/drive/16-IJ7qdB9BQFfl0uH-bbs0stQSS8_kss?usp=sharing" title = "VisData4AIM_VD4.ipynb">VisData4AIM_VD4.ipynb</a>
 <a href = "https://colab.research.google.com/drive/18aVvobm6BtaK7YQSvF5cKGaefK43wN-L?usp=sharing" title = "PyTorchNN4PLSF_VD4.ipynb">PyTorchNN4PLSF_VD4.ipynb</a></pre>
-<h3>Chapter 07: A Roadmap to Build AI-Based Models to Predict Binding Affinity</h3>
+<h3>Chapter 06: A Roadmap to Build AI-Based Models to Predict Affinity</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1wiBIIW7R3GrTrA_7G3ChALA0-FJ1HPKY?usp=sharing" title = "prepare_BindingDB4AI_VD5.ipynb">prepare_BindingDB4AI_VD5.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/1wiBIIW7R3GrTrA_7G3ChALA0-FJ1HPKY?usp=sharing" title = "BindingDB4AIM_VD5.ipynb">BindingDB4AIM_VD5.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1Lx-0v9ZG5_gWHTzf_qLsi_SAlhqLYiMB?usp=sharing" title = "FeatureEng4PLSF_VD5.ipynb">FeatureEng4PLSF_VD5.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1RFCKn_HULuTLWV1vZDZ0ERvEBCS_SeOG?usp=sharing" title = "visualize_dataset4AI_VD5.ipynb">visualize_dataset4AI_VD5.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1F54ArL-BIufmFdw1yIwsxR5IdXSk9v2a?usp=sharing" title = "PyTorchNN4PLSF_VD5.ipynb">PyTorchNN4PLSF_VD5.ipynb</a></pre>
-<h3>Chapter 08: Gradient-Boosted Trees for Drug Science with Vina Scoring Function</h3>
+<a href = "https://colab.research.google.com/drive/1RFCKn_HULuTLWV1vZDZ0ERvEBCS_SeOG?usp=sharing" title = "VisData4AIM_VD5.ipynb">VisData4AIM_VD5.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1F54ArL-BIufmFdw1yIwsxR5IdXSk9v2a" title = "PyTorchNN4PLSF_VD5.ipynb">PyTorchNN4PLSF_VD5.ipynb</a></pre>
+<h3>Chapter 07: Gradient-Boosted Trees for Drug Science with Vina</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/17zH1OdraK3cPAl8zcmvCDMobjnnW0gdU?usp=sharing" title = "prepare_BindingDB4AI_VD6.ipynb">prepare_BindingDB4AI_VD6.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/17zH1OdraK3cPAl8zcmvCDMobjnnW0gdU?usp=sharing" title = "BindingDB4AIM_VD6.ipynb">BindingDB4AIM_VD6.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1QrYhVTcdpXVDMAuQ4MKuVx-NUs-pKhPJ?usp=sharing" title = "FeatureEng4PLSF_VD6.ipynb">FeatureEng4PLSF_VD6.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1PghwW_gWzW4f6BkD8zZC_BAzxcNX8zjK?usp=sharing" title = "visualize_dataset4AI_VD6.ipynb">visualize_dataset4AI_VD6.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1OrsNc2b9aRzEip7E-keO2VsBXBT6TQLe?usp=sharing" title = "GBoostedTrees4PLSF.ipynb">GBoostedTrees4PLSF.ipynb</a></pre>
-<h3>Chapter 09: Histogram-based Gradient Boosting Regressor for Docking</h3>
+<a href = "https://colab.research.google.com/drive/1PghwW_gWzW4f6BkD8zZC_BAzxcNX8zjK?usp=sharing" title = "VisData4AIM_VD6.ipynb">VisData4AIM_VD6.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1OrsNc2b9aRzEip7E-keO2VsBXBT6TQLe?usp=sharing" title = "GBoostedTrees4PLSF_VD6.ipynb">GBoostedTrees4PLSF_VD6.ipynb</a></pre>
+<h3>Chapter 08: Histogram-Based Gradient Boosting for Docking</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1v_VtIXF0p6KS1cT4qgq1syo9EOnfiHI3?usp=sharing" title = "prepare_BindingDB4AI_VD7.ipynb">prepare_BindingDB4AI_VD7.ipynb</a>
+<pre><a href = "https://colab.research.google.com/drive/1v_VtIXF0p6KS1cT4qgq1syo9EOnfiHI3?usp=sharing" title = "BindingDB4AIM_VD7.ipynb">BindingDB4AIM_VD7.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1gs7wr3lzR6zoJqAPLKrRwQHuwpcxSX1N?usp=sharing" title = "FeatureEng4PLSF_VD7.ipynb">FeatureEng4PLSF_VD7.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1KjpVz5Vj271GhMh16CLGINvaQNo57Jzi?usp=sharing" title = "visualize_dataset4AI_VD7.ipynb">visualize_dataset4AI_VD7.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1oS_UAxj_Qy-ivOsgvdFtUXBXam5zb214?usp=sharing" title = "HistGB4PLSF.ipynb">HistGB4PLSF.ipynb</a></pre>
+<a href = "https://colab.research.google.com/drive/1KjpVz5Vj271GhMh16CLGINvaQNo57Jzi?usp=sharing" title = "VisData4AIM_VD7.ipynb">VisData4AIM_VD7.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1oS_UAxj_Qy-ivOsgvdFtUXBXam5zb214?usp=sharing" title = "HistGB4PLSF_VD7.ipynb">HistGB4PLSF_VD7.ipynb</a></pre>
+<h3>Chapter 09: Adaptive Boosting for Vina Scoring Function</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1dw5g2VtK3d0mpdTx-JNFHzZRNKox9ntU?usp=sharing" title = "BEx4AIM_AIBMDD_09.ipynb">BEx4AIM_AIBMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1S3e_T0chPJtTLhFt_zPyAU5KE6y_mMbE?usp=sharing" title = "EDOME_AIBMDD_09.ipynb">EDOME_AIBMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/18s5oLszU9ZSK7xzd-2mPlOqiLf8EtudM?usp=sharing" title = "R4PLSF_AIBMDD_09.ipynb">R4PLSF_AIBMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1a1GCeDh6gA673yXtjtYDCBlR9uTaDWaB?usp=sharing" title = "EDOME2_AIBMDD_09.ipynb">EDOME2_AIBMDD_09.ipynb</a></pre>
+<h3>Chapter 10: XGBoost Regressor for Scoring Function Development</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1WpJFxdG0z5xgTmAsmHOAKvCOTl9L0Z3V?usp=sharing" title = "BEx4AIM_AIBMDD_10.ipynb">BEx4AIM_AIBMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1T760X9GU6M5Nj8UD6naBQ2K3o-qpgH3F?usp=sharing" title = "EDOME_AIBMDD_10.ipynb">EDOME_AIBMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1d1lw5E9-Km45SwlTKEEar7t6rYUaiTlC?usp=sharing" title = "R4PLSF_AIBMDD_10.ipynb">R4PLSF_AIBMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1X264kllz7Z941bAwCVWMEluPcNLbSj2a?usp=sharing" title = "EDOME2_AIBMDD_10.ipynb">EDOME2_AIBMDD_10.ipynb</a></pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
