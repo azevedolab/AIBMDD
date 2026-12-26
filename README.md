@@ -11,12 +11,11 @@ The success of deep learning techniques in building protein models expands the p
 <a href = "https://colab.research.google.com/drive/1jDWnzfcMI8B7jDwX9V27dRwmfJIAlEBD?usp=sharing" title = "MVD4AIM_AIBMDD_01.ipynb">MVD4AIM_AIBMDD_01.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1QgJTWHoNCnhXEP-1i0vNu7L6SweZ9jAy?usp=sharing" title = "VisData4AIM_AIBMDD_01.ipynb">VisData4AIM_AIBMDD_01.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1Eo9wvxXTmVvECUpetPRKQgvOhaM980Cr?usp=sharing" title = "PyTorchNN4PLSF_AIBMDD_01.ipynb">PyTorchNN4PLSF_AIBMDD_01.ipynb</a></pre>
-<h3>Chapter 02: Combining Docking Simulations with Artificial Intelligence</h3>
+<h3>Chapter 02: Vina Scoring Function for Protein-Ligand Docking</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1tqKTwLlYEfMB-4RYW9mcCF9o4e6OSgEx?usp=sharing" title = "prepare_BindingDB4AI.ipynb">prepare_BindingDB4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1jDWnzfcMI8B7jDwX9V27dRwmfJIAlEBD?usp=sharing" title = "prepare_MVD4AI.ipynb">prepare_MVD4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1QgJTWHoNCnhXEP-1i0vNu7L6SweZ9jAy?usp=sharing" title = "visualize_dataset4AI.ipynb">visualize_dataset4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1Eo9wvxXTmVvECUpetPRKQgvOhaM980Cr?usp=sharing" title = "PyTorchNN4PLSF.ipynb">PyTorchNN4PLSF.ipynb</a></pre>
+<pre><a href = "https://colab.research.google.com/drive/1m2uF3sTL-w1o8zDj_sJZOjU0wDaGOY_t?usp=sharing" title = "BindingDB4AIM_VD1.ipynb">BindingDB4AIM_VD1.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1vSthK4rUKhiRqIlBor4ZrYv-pScB-gnf?usp=sharing" title = "VisData4AIM_VD1.ipynb">VisData4AIM_VD1.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1YZ__SlaArKpXXaKQdlIWgcPxlB8If-E0?usp=sharing" title = "PyTorchNN4PLSF_VD1.ipynb">PyTorchNN4PLSF_VD1.ipynb</a></pre>
 <h3>Chapter 03: Vina Scoring Function for Protein-Ligand Docking Simulations</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
 <pre><a href = "https://colab.research.google.com/drive/1m2uF3sTL-w1o8zDj_sJZOjU0wDaGOY_t?usp=sharing" title = "prepare_BindingDB4AI_VD1.ipynb">prepare_BindingDB4AI_VD1.ipynb</a>
