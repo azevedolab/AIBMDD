@@ -5,12 +5,12 @@ Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" t
 The success of deep learning techniques in building protein models expands the portion of protein-structure space available for drug discovery projects. Additionally, binding databases provide receptor-ligand affinity data fully integrated with structural data. Thanks to these developments, we have an ideal scenario for AI development to address protein-ligand interactions. We can integrate binding and structural data to train AI models to predict affinity based on atomic coordinates. With this in mind, we prepared this book on AI models built to address protein-drug interactions. Here we have state-of-the-art techniques focused on protein-ligand interactions. We describe the most recent developments in the scoring functions available in the docking program AutoDock Vina. We explore the concept of scoring function space to build AI models that predict binding affinity from the atomic coordinates of protein-ligand complexes. You will find chapters focused on applications of PyTorch and Scikit-Learn for building AI models to predict binding affinity.
 <br> </br>
 <h2>Chapters</h2>
-<h3><b>Chapter 01: Databases for Drug Discovery with Artificial Intelligence</b></h3>
+<h3><b>Chapter 01: Combining Docking Simulations with AI</b></h3>
 <b>Jupyter Notebooks (Google Colab)</b>
-<pre><a href = "https://colab.research.google.com/drive/1tqKTwLlYEfMB-4RYW9mcCF9o4e6OSgEx?usp=sharing" title = "prepare_BindingDB4AI.ipynb">prepare_BindingDB4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1jDWnzfcMI8B7jDwX9V27dRwmfJIAlEBD?usp=sharing" title = "prepare_MVD4AI.ipynb">prepare_MVD4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1QgJTWHoNCnhXEP-1i0vNu7L6SweZ9jAy?usp=sharing" title = "visualize_dataset4AI.ipynb">visualize_dataset4AI.ipynb</a>
-<a href = "https://colab.research.google.com/drive/1Eo9wvxXTmVvECUpetPRKQgvOhaM980Cr?usp=sharing" title = "PyTorchNN4PLSF.ipynb">PyTorchNN4PLSF.ipynb</a></pre>
+<pre><a href = "https://colab.research.google.com/drive/1tqKTwLlYEfMB-4RYW9mcCF9o4e6OSgEx?usp=sharing" title = "BindingDB4AIM_AIBMDD_01.ipynb">BindingDB4AIM_AIBMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1jDWnzfcMI8B7jDwX9V27dRwmfJIAlEBD?usp=sharing" title = "MVD4AIM_AIBMDD_01.ipynb">MVD4AIM_AIBMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1QgJTWHoNCnhXEP-1i0vNu7L6SweZ9jAy?usp=sharing" title = "VisData4AIM_AIBMDD_01.ipynb">VisData4AIM_AIBMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Eo9wvxXTmVvECUpetPRKQgvOhaM980Cr?usp=sharing" title = "PyTorchNN4PLSF_AIBMDD_01.ipynb">PyTorchNN4PLSF_AIBMDD_01.ipynb</a></pre>
 <h3>Chapter 02: Combining Docking Simulations with Artificial Intelligence</h3>
 <b>Jupyter Notebooks (Google Colab)</b>
 <pre><a href = "https://colab.research.google.com/drive/1tqKTwLlYEfMB-4RYW9mcCF9o4e6OSgEx?usp=sharing" title = "prepare_BindingDB4AI.ipynb">prepare_BindingDB4AI.ipynb</a>
