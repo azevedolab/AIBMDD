@@ -1,6 +1,6 @@
-# AIBMDD
-<br><b>AI-Based Models in Drug Discovery</b></br>
-Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a> Proposed date: January 31, 2027.
+# AIBMDD: AI-Based Models in Drug Discovery
+<b><br>Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a></br>
+Proposed date: January 31, 2027.</b>
 <br> </br>
 The success of deep learning techniques in building protein models expands the portion of protein-structure space available for drug discovery projects. Additionally, binding databases provide receptor-ligand affinity data fully integrated with structural data. Thanks to these developments, we have an ideal scenario for AI development to address protein-ligand interactions. We can integrate binding and structural data to train AI models to predict affinity based on atomic coordinates. With this in mind, we prepared this book on AI models built to address protein-drug interactions. Here we have state-of-the-art techniques focused on protein-ligand interactions. We describe the most recent developments in the scoring functions available in the docking program AutoDock Vina. We explore the concept of scoring function space to build AI models that predict binding affinity from the atomic coordinates of protein-ligand complexes. You will find chapters focused on applications of PyTorch and Scikit-Learn for building AI models to predict binding affinity.
 <br> </br>
@@ -62,6 +62,18 @@ The success of deep learning techniques in building protein models expands the p
 <a href = "https://colab.research.google.com/drive/1T760X9GU6M5Nj8UD6naBQ2K3o-qpgH3F?usp=sharing" title = "EDOME_AIBMDD_10.ipynb">EDOME_AIBMDD_10.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1d1lw5E9-Km45SwlTKEEar7t6rYUaiTlC?usp=sharing" title = "R4PLSF_AIBMDD_10.ipynb">R4PLSF_AIBMDD_10.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1X264kllz7Z941bAwCVWMEluPcNLbSj2a?usp=sharing" title = "EDOME2_AIBMDD_10.ipynb">EDOME2_AIBMDD_10.ipynb</a></pre>
+<h3>Chapter 11: Boosting Methods Applied to Drug Discovery</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/10symHCeKjq1RjMtmFwfl6M9IlJC7xngf?usp=sharing" title = "BEx4AIM_AIBMDD_11.ipynb">BEx4AIM_AIBMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1fKyPdEWiLYL1XXDPMZnys9-P7F_th6gO?usp=sharing" title = "EDOME_AIBMDD_11.ipynb">EDOME_AIBMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1s4jjLiRHG82oVjKF7Ndo-MwjGn1jOg4x?usp=sharing" title = "R4PLSF_AIBMDD_11.ipynb">R4PLSF_AIBMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/19STZsRukrBkmwfpf7tSbnsT2jtYghc_G?usp=sharing" title = "EDOME2_AIBMDD_11.ipynb">EDOME2_AIBMDD_11.ipynb</a></pre>
+<h3>Chapter 12: Random Forest for Docking Simulations with Vina</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1lGiwgQ_1bDWK3EsfCVfAd6ZyRMGlnmKt?usp=sharing" title = "BEx4AIM_AIBMDD_12.ipynb">BEx4AIM_AIBMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1-F4C3LDwNdJ4igVqkPMteVbpTGhAlcCi?usp=sharing" title = "EDOME_AIBMDD_12.ipynb">EDOME_AIBMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1DiTVSTpXrVyCz_FO-ZjJf5cTfc3JLnoH?usp=sharing" title = "R4PLSF_AIBMDD_12.ipynb">R4PLSF_AIBMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1n04B3QknRPhNye-sAxvVFQgMTqRpsKRL?usp=sharing" title = "EDOME2_AIBMDD_12.ipynb">EDOME2_AIBMDD_12.ipynb</a></pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
