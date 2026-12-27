@@ -1,4 +1,4 @@
-# AIBMDD: AI-Based Models in Drug Discovery
+# AI-Based Models in Drug Discovery
 <b><br>Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a></br>
 Proposed date: January 31, 2027.</b>
 <br> </br>
@@ -104,6 +104,12 @@ The success of deep learning techniques in building protein models expands the p
 <a href = "https://colab.research.google.com/drive/18H5e6be6AQFKJPjZyCumRDZGuAT4Qec3?usp=sharing" title = "EDOME_AIBMDD_17.ipynb">EDOME_AIBMDD_17.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1VCYUvXtXLjvZrgsjOIORtNl4DHXVw-Ch?usp=sharing" title = "R4PLSF_AIBMDD_17.ipynb">R4PLSF_AIBMDD_17.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1T9goEyndK1w0yoPMDxKU4XJDFIPtV33a?usp=sharing" title = "EDOME2_AIBMDD_17.ipynb">EDOME2_AIBMDD_17.ipynb</a></pre>
+<h3>Chapter 18: Scoring Functions with Multi-Layer Perceptrons</h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/17cb_lmJH1dszf2O8eX6-6B96YKEvInDb?usp=sharing" title = "BEx4AIM_AIBMDD_18.ipynb">BEx4AIM_AIBMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1-tODUkbxDNhsYDDTBQTOkxg2TcS5E8BH?usp=sharing" title = "EDOME_AIBMDD_18.ipynb">EDOME_AIBMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1xCs4geKuoZ5xDv5aoxsINDd3RHhoSMF_?usp=sharin" title = "R4PLSF_AIBMDD_18.ipynb">R4PLSF_AIBMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Qy1EfxQCh064KxpXNa_aNXTt_g9PZtYx?usp=sharing" title = "EDOME2_AIBMDD_18.ipynb">EDOME2_AIBMDD_18.ipynb</a></pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
